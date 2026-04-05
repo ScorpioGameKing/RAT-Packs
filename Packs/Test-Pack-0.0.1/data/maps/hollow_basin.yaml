@@ -1,0 +1,399 @@
+name: Hollow Basin
+image: /Test-Pack-0.0.1/images/maps/map_hollow_basin.png
+rules:
+  - NONE
+
+locations:
+  encouraging_statue:
+    rules:
+      - NONE
+    name: Encouraging Statue
+    items:
+      replica_sword:
+        name: Replica Sword
+        rules:
+        - NONE
+      encouraging_statue_lore:
+        name: (LORE) Encouraging Statue's Words
+        rules:
+        - NONE
+    position:
+      x: 640
+      y: 835
+
+  final_advice:
+    rules:
+      - NONE
+    name: Final Advice
+    items:
+      final_advice:
+        name: (LORE) Final Advice
+        rules:
+          - NONE
+    position:
+      x: 680
+      y: 980
+
+  cultists_writings:
+    name: Cultist's Writings
+    rules:
+      - NONE
+    items:
+      cultists_writings:
+        name: (LORE) Cultist's Writings
+        rules:
+          - NONE
+    position:
+      x: 560
+      y: 1790
+
+  to_hunger_to_die:
+    name: To Hunger, To Die
+    rules:
+      - NONE
+    items:
+      to_hunger_to_die:
+        name: (LORE) To Hunger, To Die
+        rules:
+          - NONE
+    position:
+      x: 358
+      y: 1628
+
+  visions_of_byagototh:
+    name: Visions of Byagototh
+    rules:
+      - NONE
+    items:
+      visions_of_byagototh:
+        name: (LORE) Visions of Byagototh
+        rules:
+          - NONE
+    position:
+      x: 268
+      y: 1600
+
+  autopsy_report:
+    name: Autopsy Report
+    rules:
+      - NONE
+    items:
+      autopsy_report:
+        name: (LORE) Autopsy Report
+        rules:
+          - NONE
+    position:
+      x: 824
+      y: 1410
+
+  on_the_bodies_of_abdul_cultists:
+    name: On the Bodies of Abdul Cultists
+    rules:
+      - NONE
+    items:
+      on_the_bodies_of_abdul_cultists:
+        name: (LORE) On the Bodies of Abdul Cultists
+        rules:
+          - NONE
+    position:
+      x: 983
+      y: 1748
+
+  you_are_in_the_know_right:
+    name: You are in the know right?
+    rules:
+      - NONE
+    items:
+      you_are_in_the_know_right:
+        name: (LORE) You are in the know right?
+        rules:
+          - NONE
+    position:
+      x: 317
+      y: 1759
+
+  rightmost_water_room_right:
+    name: Rightmost Water Room (Right)
+    rules:
+      - NONE
+    items:
+      mana_vial:
+        name: Mana Vial
+        rules:
+          - NONE
+    position:
+      x: 1550
+      y: 1110
+
+  rightmost_water_room_left:
+    name: Rightmost Water Room (Left)
+    rules:
+      - NONE
+    items:
+      spell_ring_ghost_light:
+        name: Spell Ring (Ghost Light)
+        rules:
+          - NONE
+    position:
+      x: 1550
+      y: 875
+
+  leftmost_water_room:
+    name: Leftmost Water Room
+    items:
+      health_vial:
+        name: Health Vial
+        rules:
+          - NONE
+    position:
+      x: 1647
+      y: 641
+
+    rules:
+    - NONE
+  chest_near_demi:
+    name: Chest Near Demi
+    rules:
+      - NONE
+    items:
+      spell_ring_flame_spear:
+        name: Spell Ring (Flame Spear)
+        rules:
+          - NONE
+    position:
+      x: 808
+      y: 333
+
+  near_enchanted_door:
+    name: Near Enchanted Door
+    rules:
+      - NONE
+    items:
+      health_vial:
+        name: Health Vial
+        rules:
+          - NONE
+    position:
+      x: 906
+      y: 1347
+
+  dark_tunnel_after_enchanted_door:
+    name: Dark Tunnel After Enchanted Door
+    rules:
+    - NONE
+    items:
+      torch:
+        name: Torch
+        rules:
+          - NONE
+    position:
+      x: 1175
+      y: 1440
+
+  temple_fountain:
+    name: Temple Fountain
+    rules:
+      - NONE
+    items:
+      health_vial:
+        name: Health Vial
+        rules:
+          - NONE
+    position:
+      x: 671
+      y: 1818
+
+  temple_ritual_table:
+    name: Temple Ritual Table
+    rules:
+      - NONE
+    items:
+      ritual_dagger:
+        name: Ritual Dagger
+        rules:
+          - NONE
+    position:
+      x: 572
+      y: 1702
+
+  temple_altar_chest:
+    name: Temple Altar Chest
+    rules:
+      - NONE
+    items:
+      spell_ring_lithomancy:
+        name: Spell Ring (Lithomancy)
+        rules:
+          - NONE
+    position:
+      x: 392
+      y: 1637
+
+  temple_hidden_room_behind_pillar_left:
+    name: Temple Hidden Room Behind Pillar (Left)
+    rules:
+      - NONE
+    items:
+      health_vial:
+        name: Health Vial
+        rules:
+          - NONE
+    position:
+      x: 535
+      y: 1329
+
+  temple_hidden_room_behind_pillar_right:
+    name: Temple Hidden Room Behind Pillar (Right)
+    rules:
+      - NONE
+    items:
+      health_vial:
+        name: Health Vial
+        rules:
+          - NONE
+    position:
+      x: 561
+      y: 1345
+
+  temple_ritual_table_after_bridge:
+    name: Temple Ritual Table After Bridge
+    rules:
+      - NONE
+    items:
+      spell_ring_flame_flare:
+        name: Spell Ring (Flame Flare)
+        rules:
+          - NONE
+    position:
+      x: 777
+      y: 1456
+
+  temple_small_pillar_top:
+    name: Temple Small Pillar Top
+    rules:
+      - NONE
+    items:
+      health_vial:
+        name: Health Vial
+        rules:
+          - NONE
+    position:
+      x: 655
+      y: 1503
+
+  temple_pillar_room_left:
+    name: Temple Pillar Room Left
+    rules:
+      - NONE
+    items:
+      crystal_shard:
+        name: Crystal Shard
+        rules:
+          - NONE
+    position:
+      x: 1041
+      y: 1639
+
+  temple_pillar_room_back_left:
+    name: Temple Pillar Room Back Left
+    rules:
+      - NONE
+    items:
+      wooden_shield:
+        name: Wooden Shield
+        rules:
+          - NONE
+    position:
+      x: 1013
+      y: 1748
+
+  temple_pillar_room_back_right:
+    name: Temple Pillar Room Back Right
+    rules:
+      - NONE
+    items:
+      blood_wine:
+        name: Blood Wine
+        rules:
+          - NONE
+    position:
+      x: 913
+      y: 1769
+
+  temple_pillar_room_hidden_room:
+    name: Temple Pillar Room Hidden Room
+    rules:
+      - NONE
+    items:
+      spell_ring_blood_strike:
+        name: Spell Ring (Blood Strike)
+        rules:
+          - NONE
+    position:
+      x: 827
+      y: 1739
+
+  temple_blood_altar:
+    name: Temple Blood Altar
+    rules:
+      - NONE
+    items:
+      10_strange_coins:
+        name: 10 Strange Coins
+        rules:
+          - NONE
+    position:
+      x: 349
+      y: 1600
+
+  alcove_on_path_to_yosei_forest:
+    name: Alcove on Path to Yosei Forest
+    rules:
+      - NONE
+    items:
+      steel_spear:
+        name: Steel Spear
+        rules:
+          - NONE
+    position:
+      x: 804
+      y: 1279
+
+  temple_hidden_room_in_sewer:
+    name: Temple Hidden Room In Sewer
+    rules:
+      - NONE
+    items:
+      vhs_tape:
+        name: VHS Tape
+        rules:
+          - NONE
+    position:
+      x: 337
+      y: 1719
+
+  temple_table_in_sewer:
+    name: Temple Table in Sewer
+    rules:
+      - NONE
+    items:
+      stone_club:
+        name: Stone Club
+        rules:
+          - NONE
+    position:
+      x: 291
+      y: 2295
+
+  temple_sewer_puzzle:
+    name: Temple Sewer Puzzle
+    rules:
+      - NONE
+    items:
+      corrupted_key:
+        name: Corrupted Key
+        rules:
+          - NONE
+    position:
+      x: 142
+      y: 1974

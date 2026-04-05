@@ -1,0 +1,86 @@
+name: Wing's Rest
+image: /Test-Pack-0.0.1/images/maps/map_wings_rest.png
+rules:
+  - NONE
+
+locations:
+  Rafters:
+    name: Rafters
+    rules:
+      - NONE
+    items:
+      Ocean Elixir:
+        name: Ocean Elixir
+        rules:
+          - NONE
+    position:
+      x: 729
+      y: 1340
+
+  Starting_Weapon_Bench:
+    name: Starting Weapon Bench
+    rules:
+      - NONE
+    items:
+      Crystal_Shard:
+        name: Crystal Shard
+        rules:
+          - NONE
+    position:
+      x: 548
+      y: 126
+
+  Clive's_Gift:
+    name: Clive's Gift
+    rules:
+      - NONE
+    items:
+      Health Vial:
+        name: Health Vial
+        rules:
+          - NONE
+    position:
+      x: 420
+      y: 858
+
+  Demi's Gift:
+    name: Demi's Gift
+    rules:
+      - NONE
+    items:
+      Class Based Gift:
+        name: Class Based Gift
+        rules:
+          - NONE
+      Dusty Crystal Orb:
+        name: Dusty Crystal Orb
+        rules:
+          - NONE
+      Demi's Spooky Treats:
+        name: Demi's Spooky Treats
+        rules:
+          - NONE
+      Demi's Reward for All Soul Candies:
+        name: Demi's Reward for All Soul Candies
+        rules:
+          - NONE
+      Jingle Bells:
+        name: Jingle Bells
+        rules:
+          - NONE
+    position:
+      x: 794
+      y: 561
+  
+  Statue Honoring the Moon:
+    name: Statue Honoring the Moon
+    rules:
+      - NONE
+    items:
+      Statue Honoring the Moon:
+        name: Statue Honoring the Moon
+        rules:
+          - NONE
+    position:
+      x: 620
+      y: 1128
